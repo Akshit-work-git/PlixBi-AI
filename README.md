@@ -1,21 +1,3 @@
----
-
-title: PlixBi-AI
-
-emoji: 🚀
-
-colorFrom: blue
-
-colorTo: purple
-
-sdk: docker
-
-app_port: 7860
-
----
-
-
-
 PlixBi Intelligence
 
 Built from first principles.
