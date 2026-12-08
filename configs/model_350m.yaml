@@ -1,0 +1,2 @@
+model: {vocab_size: 32000, dim: 1024, n_layers: 24, n_heads: 16, n_kv_heads: 4, hidden_dim: 3328, max_seq_len: 2048, rope_theta: 10000.0, rope_scaling: 1.0, norm_eps: 1.0e-5, dropout: 0.0}
+train: {seed: 1337, batch_size: 2, grad_accum_steps: 32, max_steps: 150000, learning_rate: 2.5e-4, min_lr_ratio: 0.1, warmup_steps: 3000, weight_decay: 0.1, grad_clip: 1.0, eval_interval: 500, eval_steps: 50, save_interval: 1000, dtype: bfloat16, compile: true, num_workers: 4}

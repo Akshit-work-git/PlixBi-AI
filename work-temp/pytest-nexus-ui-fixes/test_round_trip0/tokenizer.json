@@ -1,0 +1,287 @@
+{
+  "version": "1.0",
+  "truncation": null,
+  "padding": null,
+  "added_tokens": [
+    {
+      "id": 0,
+      "content": "<|pad|>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 1,
+      "content": "<|bos|>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 2,
+      "content": "<|eos|>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 3,
+      "content": "<|system|>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 4,
+      "content": "<|user|>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 5,
+      "content": "<|assistant|>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 6,
+      "content": "<|tool|>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 7,
+      "content": "<|tool_result|>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 8,
+      "content": "<|unk|>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    }
+  ],
+  "normalizer": null,
+  "pre_tokenizer": {
+    "type": "ByteLevel",
+    "add_prefix_space": false,
+    "trim_offsets": true,
+    "use_regex": true
+  },
+  "post_processor": null,
+  "decoder": {
+    "type": "ByteLevel",
+    "add_prefix_space": true,
+    "trim_offsets": true,
+    "use_regex": true
+  },
+  "model": {
+    "type": "BPE",
+    "dropout": null,
+    "unk_token": "<|unk|>",
+    "continuing_subword_prefix": null,
+    "end_of_word_suffix": null,
+    "fuse_unk": false,
+    "byte_fallback": false,
+    "ignore_merges": false,
+    "vocab": {
+      "<|pad|>": 0,
+      "<|bos|>": 1,
+      "<|eos|>": 2,
+      "<|system|>": 3,
+      "<|user|>": 4,
+      "<|assistant|>": 5,
+      "<|tool|>": 6,
+      "<|tool_result|>": 7,
+      "<|unk|>": 8,
+      "+": 9,
+      "1": 10,
+      ":": 11,
+      "=": 12,
+      "A": 13,
+      "a": 14,
+      "c": 15,
+      "d": 16,
+      "e": 17,
+      "f": 18,
+      "h": 19,
+      "l": 20,
+      "m": 21,
+      "n": 22,
+      "o": 23,
+      "r": 24,
+      "s": 25,
+      "w": 26,
+      "x": 27,
+      "©": 28,
+      "Ã": 29,
+      "Ġ": 30,
+      "Ġc": 31,
+      "+=": 32,
+      "af": 33,
+      "an": 34,
+      "de": 35,
+      "el": 36,
+      "hel": 37,
+      "ld": 38,
+      "lo": 39,
+      "me": 40,
+      "or": 41,
+      "ode": 42,
+      "ome": 43,
+      "some": 44,
+      "wor": 45,
+      "Ã©": 46,
+      "Ġ1": 47,
+      "Ġx": 48,
+      "Ġ+=": 49,
+      "Ġan": 50,
+      "Ġsome": 51,
+      "Ġwor": 52,
+      "Ġcaf": 53,
+      "Ġcode": 54,
+      "hello": 55,
+      "Ġand": 56,
+      "Ġworld": 57,
+      "ĠcafÃ©": 58
+    },
+    "merges": [
+      [
+        "Ġ",
+        "c"
+      ],
+      [
+        "+",
+        "="
+      ],
+      [
+        "a",
+        "f"
+      ],
+      [
+        "a",
+        "n"
+      ],
+      [
+        "d",
+        "e"
+      ],
+      [
+        "e",
+        "l"
+      ],
+      [
+        "h",
+        "el"
+      ],
+      [
+        "l",
+        "d"
+      ],
+      [
+        "l",
+        "o"
+      ],
+      [
+        "m",
+        "e"
+      ],
+      [
+        "o",
+        "r"
+      ],
+      [
+        "o",
+        "de"
+      ],
+      [
+        "o",
+        "me"
+      ],
+      [
+        "s",
+        "ome"
+      ],
+      [
+        "w",
+        "or"
+      ],
+      [
+        "Ã",
+        "©"
+      ],
+      [
+        "Ġ",
+        "1"
+      ],
+      [
+        "Ġ",
+        "x"
+      ],
+      [
+        "Ġ",
+        "+="
+      ],
+      [
+        "Ġ",
+        "an"
+      ],
+      [
+        "Ġ",
+        "some"
+      ],
+      [
+        "Ġ",
+        "wor"
+      ],
+      [
+        "Ġc",
+        "af"
+      ],
+      [
+        "Ġc",
+        "ode"
+      ],
+      [
+        "hel",
+        "lo"
+      ],
+      [
+        "Ġan",
+        "d"
+      ],
+      [
+        "Ġwor",
+        "ld"
+      ],
+      [
+        "Ġcaf",
+        "Ã©"
+      ]
+    ]
+  }
+}

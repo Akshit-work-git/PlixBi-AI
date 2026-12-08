@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "from-scratch-assistant"
+version = "0.1.0"
+description = "End-to-end Llama-style language model in PyTorch"
+requires-python = ">=3.10"
+dependencies = [
+  "torch>=2.2",
+  "numpy>=1.24",
+  "pyyaml>=6.0",
+  "tokenizers>=0.15",
+  "datasets>=2.18",
+  "huggingface_hub>=0.22",
+  "tqdm>=4.66",
+  "wandb>=0.16",
+  "fastapi>=0.110",
+  "uvicorn[standard]>=0.29",
+  "pydantic>=2.6",
+  "requests>=2.31",
+]
+
+[project.optional-dependencies]
+quality = ["datasketch>=1.6", "fasttext-wheel>=0.9.2"]
+eval = ["lm-eval>=0.4.5", "human-eval>=1.0.3"]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools]
+packages = ["tokenizer", "data", "model", "train", "sft", "align", "eval", "serve", "tools_agent"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
